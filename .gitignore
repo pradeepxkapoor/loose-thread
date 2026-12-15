@@ -1,0 +1,22 @@
+# Local dependencies and IDE caches
+.deps/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Renders and intermediate files
+*.mp4
+*.mov
+*.mkv
+*.zip
+/proof/
+/work/*
+!/work/music.wav
